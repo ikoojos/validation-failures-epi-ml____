@@ -1,7 +1,6 @@
 """Figure 1 (RQ1): distinct candidate failure modes against pipelines coded.
 
 Reproduces the pgfplots figure in sections/rq1_results.tex.
-Data: Saturation sheet of RQ1_coding_final.xlsx (Claude Coding Log, 28 Oct 2026).
 Run:  python saturation_plot.py   ->  saturation.pdf and saturation.png
 """
 import matplotlib.pyplot as plt
